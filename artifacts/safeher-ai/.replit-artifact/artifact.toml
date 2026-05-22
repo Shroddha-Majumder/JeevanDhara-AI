@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "SafeHer AI"
+version = "1.0.0"
+id = "artifacts/safeher-ai"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 18143
+
+[services.development]
+run = "pnpm --filter @workspace/safeher-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/safeher-ai", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/safeher-ai", "run", "serve" ]
+
+[services.env]
+PORT = "18143"
+BASE_PATH = "/"

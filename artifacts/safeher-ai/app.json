@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Raksha Setu",
+    "slug": "rakshasetu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "rakshasetu",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0D14"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeHer AI needs your location to show nearby safety risks and emergency services.",
+        "NSLocationAlwaysUsageDescription": "SafeHer AI uses your location for real-time safety monitoring.",
+        "NSCameraUsageDescription": "SafeHer AI uses the camera for evidence capture during incidents.",
+        "NSPhotoLibraryUsageDescription": "SafeHer AI accesses your photos to attach evidence to incident reports.",
+        "NSMicrophoneUsageDescription": "SafeHer AI uses the microphone for voice-activated SOS and evidence recording."
+      },
+      "bundleIdentifier": "com.rakshasetu.app"
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "RECORD_AUDIO",
+        "SEND_SMS",
+        "CALL_PHONE"
+      ],
+      "package": "com.rakshasetu.app"
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-location",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
